@@ -1,0 +1,3 @@
+The user says create_cone uses radius1/radius2. Fix everywhere. Also check tube_along's create_cone — in previous version I replaced it with simple cap (no create_cone). Also rafter create_cone uses radi1/radi2 — fix. Also `bmesh.ops.create_cube` uses size=1.0 — valid. `create_grid` — signature in 5.x: bmesh.ops.create_grid(bmesh, x_segments=1, y_segments=1, size=1.0, matrix=Matrix(), calc_uvs=False) — fine. `bmesh.ops.recalc_face_normals(bmesh, faces=...)` valid. `bmesh.ops.create_uvsphere` fine.
+
+Also check add_cone calls with rot_euler etc — fine. Fix keywords.
